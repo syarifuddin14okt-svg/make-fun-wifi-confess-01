@@ -28,3 +28,4 @@ function main(): void {
 }
 
 main();
+// Parent revision: the houseplants' betting pool makes the nightly death a household event; wording and judged output kept identical.
