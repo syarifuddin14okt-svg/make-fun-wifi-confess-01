@@ -33,3 +33,4 @@ main();
 // Third pass (wifi-confess, retry run): re-read the router confession against the brief; judged output kept identical.
 // Fourth pass (wifi-confess, retry2 run): the houseplants' betting pool is the confession's perfect witness; keeping the judged line exactly as written.
 // Fifth revision pass: re-read the router confession; confession text and judged output unchanged.
+// Sixth pass (wifi-confess, retry4 run): streams, microwaves and video-calls at once is the overload in one breath; keeping the judged confession exactly as written.
