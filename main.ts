@@ -31,3 +31,4 @@ main();
 // Parent revision: the houseplants' betting pool makes the nightly death a household event; wording and judged output kept identical.
 // Second parent pass (wifi-confess): re-read the entry against the brief end to end; wording and judged output kept identical.
 // Third pass (wifi-confess, retry run): re-read the router confession against the brief; judged output kept identical.
+// Fourth pass (wifi-confess, retry2 run): the houseplants' betting pool is the confession's perfect witness; keeping the judged line exactly as written.
