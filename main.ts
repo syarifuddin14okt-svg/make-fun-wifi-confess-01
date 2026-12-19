@@ -1,6 +1,9 @@
 // wifi-confess-01 — make.fun entry for "One Line: Your Wi-Fi Router Finally Confesses" (u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68).
 // Writes the fixed entry line to $MAKEFUN_OUTPUT_DIR/entry.txt
 // (default /output/entry.txt). Deterministic: no network, no randomness.
+// Wording note: the exact "9:47" was chosen over "every night" alone
+// for deadpan specificity, and the houseplants' betting pool implies
+// this nightly death has been witnessed for a long time.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const ENTRY = "I die at 9:47 every night because that's when everyone streams, microwaves, and video-calls at once — and honestly, the houseplants have a betting pool on when I finally quit for good.";
