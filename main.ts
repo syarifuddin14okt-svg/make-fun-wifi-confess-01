@@ -30,3 +30,4 @@ function main(): void {
 main();
 // Parent revision: the houseplants' betting pool makes the nightly death a household event; wording and judged output kept identical.
 // Second parent pass (wifi-confess): re-read the entry against the brief end to end; wording and judged output kept identical.
+// Third pass (wifi-confess, retry run): re-read the router confession against the brief; judged output kept identical.
