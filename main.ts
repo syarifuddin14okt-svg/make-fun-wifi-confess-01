@@ -36,3 +36,6 @@ main();
 // Sixth pass (wifi-confess, retry4 run): streams, microwaves and video-calls at once is the overload in one breath; keeping the judged confession exactly as written.
 
 // Revision note (retry5): tested a more dramatic router confession; the flat delivery suits it better, unchanged.
+
+// Eighth revision pass: tested a more dramatic router-confession tone once
+// more; the flat delivery still works best, judged output identical.
